@@ -200,11 +200,15 @@ export const pastPrograms = [
 ];
 
 export const governingBody = [
-  { name: "Prof. Rajesh Kumar", role: "Dean, Alumni Relations", dept: "IIT Bombay" },
-  { name: "Anita Sharma (B.Tech '98)", role: "Chairperson, Time Bank", dept: "CEO, TechVenture India" },
-  { name: "Vikram Nair (MBA '05)", role: "Co-Chair", dept: "Partner, McKinsey & Company" },
-  { name: "Dr. Priya Menon (PhD '10)", role: "Academic Liaison", dept: "Associate Professor, IISc" },
-  { name: "Rohan Malhotra (B.Tech '12)", role: "Student Welfare Head", dept: "VP Engineering, Flipkart" },
+  { name: "Prof. Rajesh Kumar", role: "Dean, Alumni Relations", dept: "IIT Bombay", image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&q=80&fit=crop&crop=faces" },
+  { name: "Anita Sharma (B.Tech '98)", role: "Chairperson, Time Bank", dept: "CEO, TechVenture India", image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80&fit=crop&crop=faces" },
+  { name: "Vikram Nair (MBA '05)", role: "Co-Chair", dept: "Partner, McKinsey & Company", image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&q=80&fit=crop&crop=faces" },
+  { name: "Dr. Priya Menon (PhD '10)", role: "Academic Liaison", dept: "Associate Professor, IISc", image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&q=80&fit=crop&crop=faces" },
+  { name: "Rohan Malhotra (B.Tech '12)", role: "Student Welfare Head", dept: "VP Engineering, Flipkart", image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80&fit=crop&crop=faces" },
+];
+
+export const conveners = [
+  { name: "Neha Desai", role: "Convener, Time Bank", dept: "IIT Bombay Alumni Association", image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80&fit=crop&crop=faces" },
 ];
 
 export const teamMembers = [
@@ -221,6 +225,25 @@ export const stats = [
   { value: "340+", label: "Alumni Mentors" },
   { value: "12,000+", label: "Hours Contributed" },
   { value: "6", label: "Engagement Verticals" },
+];
+
+export const faqs = [
+  {
+    question: "Who can donate time through Time Bank?",
+    answer: "IIT Bombay alumni, faculty, and approved mentors can offer time across mentorship, workshops, reviews, and advisory sessions.",
+  },
+  {
+    question: "Who can request mentorship?",
+    answer: "Students, student groups, and institute-linked requestors can submit needs through the requestor flow and choose the relevant engagement vertical.",
+  },
+  {
+    question: "How are alumni matched with students?",
+    answer: "Matches are based on expertise, availability, engagement vertical, session format, and the requestor's stated goals.",
+  },
+  {
+    question: "Can sessions happen online?",
+    answer: "Yes. Time Bank supports online, offline, and hybrid engagements depending on mentor availability and program needs.",
+  },
 ];
 
 export const howItWorks = [
